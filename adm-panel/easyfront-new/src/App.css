@@ -1,0 +1,127 @@
+.App {
+  text-align: center;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.user-form {
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+}
+
+.delete-btn:hover {
+  background-color: #c82333;
+}
+
+.users-table {
+  margin-top: 30px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: #f8f9fa;
+  font-weight: bold;
+}
+
+tr:hover {
+  background-color: #f5f5f5;
+}
+
+
+/* Добавьте это в ваш App.css */
+
+.edit-form {
+  background-color: #fff3cd !important;
+  border: 1px solid #ffeaa7;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.save-btn {
+  background-color: #28a745 !important;
+}
+
+.save-btn:hover {
+  background-color: #218838 !important;
+}
+
+.cancel-btn {
+  background-color: #6c757d !important;
+}
+
+.cancel-btn:hover {
+  background-color: #545b62 !important;
+}
+
+.edit-btn {
+  background-color: #ffc107 !important;
+  color: #212529 !important;
+}
+
+.edit-btn:hover {
+  background-color: #e0a800 !important;
+}
+
+.edit-btn:disabled {
+  background-color: #ccc !important;
+  cursor: not-allowed;
+}
+
+tr.editing {
+  background-color: #fff3cd !important;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
